@@ -1,0 +1,8 @@
+C:\Users\UCLAB400\Downloads\S33382\S33382\bin\Debug\S33382.exe.config
+C:\Users\UCLAB400\Downloads\S33382\S33382\bin\Debug\S33382.exe
+C:\Users\UCLAB400\Downloads\S33382\S33382\bin\Debug\S33382.pdb
+C:\Users\UCLAB400\Downloads\S33382\S33382\obj\Debug\S33382.csproj.AssemblyReference.cache
+C:\Users\UCLAB400\Downloads\S33382\S33382\obj\Debug\S33382.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB400\Downloads\S33382\S33382\obj\Debug\S33382.exe
+C:\Users\UCLAB400\Downloads\S33382\S33382\obj\Debug\S33382.pdb
+C:\Users\UCLAB400\Downloads\S33382\S33382\obj\Debug\S33382.exe.config
